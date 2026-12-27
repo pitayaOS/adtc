@@ -1,0 +1,15 @@
+{
+  "originHash" : "68d1805033e45f878a7125523699bb655446849098cf05b06db9bc678a8760ff",
+  "pins" : [
+    {
+      "identity" : "devicetreekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/pitayaOS/DeviceTreeKit.git",
+      "state" : {
+        "revision" : "e03e907cd21132323a829018a0fb62fd19fdbc54",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
